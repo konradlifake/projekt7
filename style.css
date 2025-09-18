@@ -1,0 +1,29 @@
+html {
+    text-align: center;
+}
+h1 {
+    color: brown;
+}
+#opis {
+    border: 5px solid springgreen;
+    margin-left: 47%;
+    background-color: gray;
+    width: 80px;
+    color:  white;
+}
+#opis:hover{
+    background-color: black;
+}
+#foto {
+    border: 2px solid pink;
+    box-shadow: 5px 5px 10px;
+    border-radius: 100px;
+}
+#foto:hover {
+    width: 400px;
+   
+}
+footer {
+    margin-top: 20%;
+    float: left;
+}
